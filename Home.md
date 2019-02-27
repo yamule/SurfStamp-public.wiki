@@ -3,7 +3,9 @@ Please download "SurfStamp_with_example.zip" from [Release page](https://github.
 
 & cd to the decompressed directory.
 
-The resulting object will be saved as debug.obj (& texture & material files) or debug_extrude.stl.
+The resulting objects will be saved as debug.obj (& texture & material files) or debug_extrude.stl.
+
+These objects were made by v0.18 (or v0.18 alpha).
 
 ## Plain
 ![plain](https://raw.githubusercontent.com/yamule/SurfStamp-public/master/docs/img/plain.png)
