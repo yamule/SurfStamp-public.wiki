@@ -13,7 +13,7 @@ These objects were made by v0.18 (or v0.18 alpha).
 `java -jar ../SurfStamp.jar -pdb 3zsj_prot.pdb -nowater -ligand 3zsj_ligand.pdb -out debug.obj -image_size 4096 -maxfill -nohetatm`
 
 
-## Without outline
+## Without outline (-nooutline)
 ![nooutline](https://raw.githubusercontent.com/yamule/SurfStamp-public/master/docs/img/nooutline.png)
 
 `java -jar ../SurfStamp.jar -pdb 3zsj_prot.pdb -nowater -ligand 3zsj_ligand.pdb -out debug.obj -image_size 4096 -maxfill -nohetatm -nooutline`
