@@ -43,24 +43,17 @@ Please use mtl_template.dat to make ligand untransparent.
 
 ## Color interaction site (-color_scheme)
 Please save following lines as "interaction_site.dat".
-
-> residue=TRP	residue_number=181	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=HIS	residue_number=158	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=VAL	residue_number=172	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=ASN	residue_number=174	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=GLU	residue_number=184	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=ARG	residue_number=162	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=ASN	residue_number=160	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=ARG	residue_number=144	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
-
-> residue=ARG	residue_number=186	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+```
+residue=TRP	residue_number=181	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=HIS	residue_number=158	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=VAL	residue_number=172	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=ASN	residue_number=174	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=GLU	residue_number=184	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=ARG	residue_number=162	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=ASN	residue_number=160	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=ARG	residue_number=144	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+residue=ARG	residue_number=186	background_color=255,0,0	text_color=255,255,255	outline_color=0,0,0
+```
 
 ![interactionsite](https://raw.githubusercontent.com/yamule/SurfStamp-public/master/docs/img/interactionsite.png)
 
